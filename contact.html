@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doe een aanvraag | Partyverhuur Haaglanden</title>
+  <meta name="description" content="Vraag DJ-sets, speakers, feestverlichting of een fotobooth aan voor je feest in Haaglanden.">
+  <meta name="theme-color" content="#101010">
+  <meta property="og:title" content="Doe een aanvraag | Partyverhuur Haaglanden">
+  <meta property="og:description" content="Vraag DJ-sets, speakers, feestverlichting of een fotobooth aan voor je feest in Haaglanden.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/ph-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="Partyverhuur Haaglanden, naar de homepage"><svg class="logo-mark" viewBox="8 10 102 100" aria-hidden="true"><path d="M84.6 32.8 A39 39 0 1 0 84.6 87.2" fill="none" stroke="#FFFFFF" stroke-width="10"/><circle cx="56" cy="60" r="9" fill="#FFFFFF"/><path d="M73.5 49.5 A17 17 0 0 1 73.5 70.5" fill="none" stroke="#C8FA46" stroke-width="8"/><path d="M82 40 A29 29 0 0 1 82 80" fill="none" stroke="#C8FA46" stroke-width="8"/><path d="M90.5 30.5 A41 41 0 0 1 90.5 89.5" fill="none" stroke="#C8FA46" stroke-width="8"/></svg><span class="logo-word" aria-hidden="true"><b>Partyverhuur</b><span>Haaglanden</span></span></a>
+    <nav class="main-nav" id="menu" aria-label="Hoofdmenu">
+      <a href="aanbod.html">Aanbod</a>
+      <a href="index.html#feesten">Voor welk feest?</a>
+      <a href="over.html">Over ons</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="btn btn-lime header-cta" href="contact.html"><span class="cta-long">Doe een aanvraag</span><span class="cta-short">Aanvraag</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span class="menu-label">Menu</span></button>
+  </div>
+</header>
+
+<main id="inhoud">
+
+  <section class="section">
+    <div class="wrap request">
+      <header class="request-intro">
+        <h1>Doe een aanvraag</h1>
+        <p>Vertel wat je nodig hebt, wanneer en waar. We laten je weten welke mogelijkheden er zijn.</p>
+        <!-- Contactgegevens (e-mail, telefoon) hier toevoegen zodra ze zijn aangeleverd -->
+      </header>
+
+      <form class="form" id="request-form" novalidate>
+        <div class="field">
+          <label for="naam">Naam</label>
+          <input id="naam" name="naam" autocomplete="name" required aria-describedby="err-naam">
+          <p class="field-error" id="err-naam" hidden>Vul je naam in.</p>
+        </div>
+        <div class="field">
+          <label for="email">E-mailadres</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="err-email">
+          <p class="field-error" id="err-email" hidden>Vul een geldig e-mailadres in, bijvoorbeeld naam@voorbeeld.nl.</p>
+        </div>
+        <div class="field">
+          <label for="telefoon">Telefoonnummer <span class="optional">(optioneel)</span></label>
+          <input id="telefoon" name="telefoon" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="datum">Gewenste datum</label>
+          <input id="datum" name="datum" type="date" required aria-describedby="err-datum">
+          <p class="field-error" id="err-datum" hidden>Kies een datum vanaf vandaag.</p>
+        </div>
+        <div class="field">
+          <label for="locatie">Locatie</label>
+          <input id="locatie" name="locatie" placeholder="Plaats of adres" required aria-describedby="err-locatie">
+          <p class="field-error" id="err-locatie" hidden>Vul de plaats of het adres van je feest in.</p>
+        </div>
+        <div class="field">
+          <label for="type">Type feest</label>
+          <select id="type" name="type" required aria-describedby="err-type">
+            <option value="">Kies een type</option>
+            <option>Huisfeest</option>
+            <option>Verjaardag</option>
+            <option>Bedrijfsfeest</option>
+            <option>Bruiloft</option>
+            <option>Ander evenement</option>
+          </select>
+          <p class="field-error" id="err-type" hidden>Kies het type feest.</p>
+        </div>
+        <fieldset class="field full">
+          <legend>Gewenste apparatuur</legend>
+          <div class="options" id="onderdelen" aria-describedby="err-onderdelen">
+            <label class="option"><input type="checkbox" name="onderdelen" value="dj-set"><span>DJ-set</span></label>
+            <label class="option"><input type="checkbox" name="onderdelen" value="speakers"><span>Speakers</span></label>
+            <label class="option"><input type="checkbox" name="onderdelen" value="verlichting"><span>Verlichting</span></label>
+            <label class="option"><input type="checkbox" name="onderdelen" value="fotobooth"><span>Fotobooth</span></label>
+            <label class="option"><input type="checkbox" name="onderdelen" value="onzeker"><span>Weet ik nog niet</span></label>
+          </div>
+          <p class="field-error" id="err-onderdelen" hidden>Kies minstens één optie, of "Weet ik nog niet".</p>
+        </fieldset>
+        <div class="field full">
+          <label for="bericht">Bericht</label>
+          <textarea id="bericht" name="bericht" rows="4" placeholder="Bijvoorbeeld het aantal gasten of wat je voor ogen hebt" aria-describedby="err-bericht"></textarea>
+          <p class="field-error" id="err-bericht" hidden>Vertel kort iets over je feest.</p>
+        </div>
+        <!-- Verwijzing naar de privacyverklaring hier plaatsen zodra die beschikbaar is -->
+        <div class="full">
+          <button class="btn btn-lime btn-lg" type="submit">Aanvraag versturen</button>
+        </div>
+        <p class="form-status full" role="status" data-status hidden></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-logo" role="img" aria-label="Partyverhuur Haaglanden"><svg class="footer-mark" viewBox="8 10 102 100" aria-hidden="true"><path d="M84.6 32.8 A39 39 0 1 0 84.6 87.2" fill="none" stroke="#FFFFFF" stroke-width="10"/><circle cx="56" cy="60" r="9" fill="#FFFFFF"/><path d="M73.5 49.5 A17 17 0 0 1 73.5 70.5" fill="none" stroke="#C8FA46" stroke-width="8"/><path d="M82 40 A29 29 0 0 1 82 80" fill="none" stroke="#C8FA46" stroke-width="8"/><path d="M90.5 30.5 A41 41 0 0 1 90.5 89.5" fill="none" stroke="#C8FA46" stroke-width="8"/></svg><span class="footer-word" aria-hidden="true"><span class="word">Partyverhuur</span><span class="region">Haaglanden</span></span></p>
+    <div class="footer-row">
+      <nav class="footer-nav" aria-label="Footer">
+      <a href="aanbod.html">Aanbod</a>
+      <a href="index.html#feesten">Voor welk feest?</a>
+      <a href="over.html">Over ons</a>
+      <a href="contact.html">Contact</a>
+      </nav>
+      <!-- Contactgegevens en socialmediakanalen hier toevoegen zodra ze zijn aangeleverd -->
+      <p class="copy">© <span data-year>2026</span> Partyverhuur Haaglanden. Foto's via Unsplash en Pexels.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js?v=12"></script>
+</body>
+</html>
